@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Courier New", Courier, monospace;
+      }
+      #box {
+        width: 100vw;
+        height: 50px;
+        background-color: blueviolet;
+        margin-top: 200px;
+        display: flex;
+        justify-content: center;
+      }
+      button {
+        height: 30px;
+        width: 80px;
+        margin: auto;
+        overflow: hidden;
+        border: none;
+        transition: 0.3s ease;
+        position: relative;
+        z-index: 2;
+        border-radius: 5px;
+      }
+      #box1 {
+        width: 250px;
+        height: 250px;
+        background-color: orange;
+        transform: skew(-50deg);
+        position: relative;
+        bottom: 50px;
+        right: 15px;
+        z-index: -1;
+        transition: 0.5s;
+      }
+      button:hover #box1 {
+        cursor: pointer;
+        transform: translate(-50px, -50px) skew(-50deg);
+      }
+      p {
+        margin-top: 7px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box">
+      <button>
+        <p>Button</p>
+        <div id="box1"></div>
+      </button>
+    </div>
+  </body>
+</html>
